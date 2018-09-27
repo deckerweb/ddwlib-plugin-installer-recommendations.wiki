@@ -1,9 +1,19 @@
 ### Remove styling:
+
+Removes the styles from plugin cards (on hovering), and from the Plugin and Theme ZIP uploader areas.
+
 ```
+/**
+ * Remove styling options from library "DDWlib Plugin
+ *   Installer Recommendations".
+ */
 add_filter( 'ddwlib_plir/filter/installer_styles', '__return_true' );
 ```
 
 ### Make strings translateable:
+
+Via the filter the label strings are made translateable via your plugin. This means the library itself has no translations and that way is really "independent". Therefore the translations are only within your plugin, and with your plugin's textdomain. That way you can fullfill any requirements regarding textdomains and language packs for WordPress.org hosted plugins and still use the library.
+
 ```
 add_filter( 'ddwlib_plir/filter/strings/plugin_installer', 'plir_custom_strings_plugin_installer' );
 /**
