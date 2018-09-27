@@ -7,7 +7,7 @@ Removes the styles from plugin cards (on hovering), and from the Plugin and Them
  * Remove styling options from library "DDWlib Plugin
  *   Installer Recommendations".
  */
-add_filter( 'ddwlib_plir/filter/installer_styles', '__return_true' );
+add_filter( 'ddwlib_plir/filter/remove_installer_styles', '__return_true' );
 ```
 
 ### Make strings translateable:
